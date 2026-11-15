@@ -19,6 +19,14 @@ permalink: /ingenieria/3d_printing.html
 
 * [Rosahl RS1 Dehumidifier Membrane](https://www.chip45.com/prod/rosahl-rs1-micro-dehumidifier-membrane) + [Filament Drybox with Rosahl RS1 Electric Dehumidifier Membrane](https://www.printables.com/model/922708-filament-drybox-with-rosahl-rs1-electric-dehumidif)
 
+## Servicios generación interesantes
+
+* [Hi3D (Hitem3D)](https://www.hitem3d.ai/): Generación de modelos 3D a partir de imágenes o texto, con exportación a STL y 3MF. Más de 100 créditos gratuitos al registrarse; después requiere suscripción.
+* [MakerWorld MakerLab](https://makerworld.com/en/makerlab): Generación desde imágenes con varios motores, incluido Hitem3D 2.1. Dos generaciones gratuitas sin renovación; después, créditos sin suscripción desde 350 por 3 $ antes de impuestos. Hitem3D 2.1 consume 24 créditos por generación. Exporta a 3MF u OBJ, convertibles a STL en Bambu Studio. [Precios y condiciones](https://makerworld.com/en/makerlab-credit-full-guide).
+* [3D AI Studio](https://www.3daistudio.com/ImageTo3D): Varios motores de imagen a 3D y exportación a STL y 3MF. Anuncia 100 créditos gratuitos al mes y paquetes de créditos sin suscripción; comprobar las restricciones de descarga del plan gratuito.
+* [Meshy](https://www.meshy.ai/): Generación desde imágenes o texto. Incluye 100 créditos gratuitos al mes y hasta 10 descargas mensuales de modelos sin textura generados con Meshy 6 Lite. Los modelos de otros motores requieren suscripción para descargarlos, incluso comprando créditos. [Condiciones del plan gratuito](https://help.meshy.ai/en/articles/15696428-what-is-included-on-the-free-plan).
+* [Tripo API](https://developers.tripo3d.ai/en/pricing): API con créditos de prepago sin suscripción. Generación desde imagen sin textura por 0,20 $; conversión de formato desde 0,05 $ adicionales. Requiere usar la API o un script.
+
 ## Filamento
 
 * [FlexiSMART](http://www.fffworld.com/flexismart/)
