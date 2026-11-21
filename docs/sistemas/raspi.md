@@ -332,14 +332,6 @@ dtoverlay=gpio-shutdown
 
 [Aquí](https://www.stderr.nl/Blog/Hardware/RaspberryPi/PowerButton.html) se documenta en profundidad.
 
-## Pi-top
-
-### Enlaces
-
-* [pi-top-install](https://github.com/rricharz/pi-top-install): Scripts para controlar el hardware del Pi-top (teclas brillo pantalla, power off, etc.) sobre Raspbian oficial.
-* [pi-top-battery-status](https://github.com/rricharz/pi-top-battery-status): Muestra el estado de la batería del Pi-top en Raspbian.
-* [Pi-Top battery firmware / battery issues](https://www.riscosopen.org/forum/forums/5/topics/8989)
-
 ## Artículos interesantes de [TheMagPi](http://www.themagpi.com/)
 
 * Librería Python para controlar un puerto USB: Página 14 de #3 de TheMagPi
@@ -465,6 +457,14 @@ Medidas de protección:
 * [Protegiendo el servidor SSH con fail2ban](http://blog.zoogon.net/2015/02/protegiendo-el-servidor-ssh-con-fail2ban.html)
 * [Pasos para asegurar tu Raspberry Pi frente a posibles amenazas](https://www.redeszone.net/2017/09/14/pasos-asegurar-raspberry-pi-frente-posibles-amenazas/)
 
+## Pi-top
+
+### Enlaces
+
+* [pi-top-install](https://github.com/rricharz/pi-top-install): Scripts para controlar el hardware del Pi-top (teclas brillo pantalla, power off, etc.) sobre Raspbian oficial.
+* [pi-top-battery-status](https://github.com/rricharz/pi-top-battery-status): Muestra el estado de la batería del Pi-top en Raspbian.
+* [Pi-Top battery firmware / battery issues](https://www.riscosopen.org/forum/forums/5/topics/8989)
+
 ## Raspad
 
 ### Enlaces
@@ -550,6 +550,13 @@ Para conseguir emular el clic derecho del ratón procedemos como sigue (fuentes:
     Exec=twofing
     StartupNotify=false
     ```
+
+## CardputerZero
+
+### Enlaces
+
+* [CardputerZero Guide](https://docs.m5stack.com/en/compute/cardputerzero/usage)
+
 ## Raspi Camera
 
 La documentación de la librería picamera en Python está [aquí](https://picamera.readthedocs.io/en/release-1.10/index.html). Concretamente las recetas para hacer la foto están [aquí](https://picamera.readthedocs.io/en/release-1.10/recipes1.html).
