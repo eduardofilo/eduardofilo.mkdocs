@@ -46,6 +46,10 @@ permalink: /desarrollo/ia.html
 
 * [SolidCraft](https://solidcraft.io/mcp/): Servidor MCP local de SolidCraft, un CAD paramétrico de código abierto para escritorio y navegador, que permite a los agentes de IA crear geometría y operaciones, inspeccionar y medir el diseño, hacer capturas de pantalla y deshacer o exportar, tanto en modo headless como conectados a la app de escritorio.
 
+### Servicios e integraciones
+
+* [AgentMail](https://www.agentmail.to/build/hermes): Servicio de correo para agentes de IA que proporciona buzones propios y permite enviar y recibir mensajes y gestionar conversaciones mediante una API. Ofrece SDKs para Python y TypeScript; requiere una cuenta y una clave de API. Su integración con Hermes no se presenta como un plugin específico.
+
 ### Guías
 
 * [Hermes Agent Docs](https://hermes-agent.nousresearch.com/docs/user-stories)
