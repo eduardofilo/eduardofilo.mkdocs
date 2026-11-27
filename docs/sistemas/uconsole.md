@@ -24,3 +24,7 @@ permalink: /sistemas/uconsole.html
     * [uConsole AIO V2](https://hackergadgets.com/products/uconsole-aio-v2). [Board setup Guide](https://hackergadgets.com/pages/hackergadgets-uconsole-rtl-sdr-lora-gps-rtc-usb-hub-all-in-one-extension-board-setup-guide).
 * Componentes/Repuestos:
     * [Trackball](https://es.aliexpress.com/item/32809078191.html)
+
+## Aplicaciones
+
+* [Tar1090](https://forum.clockworkpi.com/t/tar1090-for-uconsole-monitor-live-planes-in-your-area/17562): Interfaz web para visualizar en un mapa y en tiempo real los aviones cercanos a partir de datos ADS-B de decodificadores como readsb o dump1090-fa.
