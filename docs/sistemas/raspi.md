@@ -557,6 +557,11 @@ Para conseguir emular el clic derecho del ratón procedemos como sigue (fuentes:
 
 * [CardputerZero Guide](https://docs.m5stack.com/en/compute/cardputerzero/usage)
 
+### Aplicaciones interesantes
+
+- [Ground0](https://github.com/Irak4t0n/Ground0). Pantalla de inicio alternativa para el CardputerZero que permite buscar aplicaciones, explorarlas por categorías y actualizarlas individualmente.
+- [RaspyJack](https://github.com/7h30th3r0n3/Raspyjack). Conjunto de herramientas portátil para auditar la seguridad de redes desde una Raspberry Pi o un CardputerZero.
+
 ## Raspi Camera
 
 La documentación de la librería picamera en Python está [aquí](https://picamera.readthedocs.io/en/release-1.10/index.html). Concretamente las recetas para hacer la foto están [aquí](https://picamera.readthedocs.io/en/release-1.10/recipes1.html).
