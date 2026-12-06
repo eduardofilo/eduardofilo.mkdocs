@@ -80,6 +80,8 @@ plugins:
         'sistemas/archlinux.md': 'sistemas/linux.md'
         'sistemas/ubuntu.md': 'sistemas/linux.md'
         'sistemas/unix.md': 'sistemas/linux.md'
+        'sistemas/uconsole.md': 'sistemas/cyberdecks.md'
+        'en/sistemas/uconsole.md': 'https://apuntes.eduardofilo.es/en/sistemas/cyberdecks.html'
 theme:
   name: material
   logo: 'images/eduardofilo.png'
@@ -271,6 +273,7 @@ nav:
     - Aplicaciones interesantes: sistemas/soft_imprescindible.md
     - AppleTV: sistemas/appletv.md
     - Buildroot: sistemas/buildroot.md
+    - Cyberdecks: sistemas/cyberdecks.md
     - Docker: sistemas/docker.md
     - e-mail: sistemas/email.md
     - Impresoras: sistemas/impresoras.md
@@ -287,7 +290,6 @@ nav:
     - Redes: sistemas/redes.md
     - Router Xiaomi MiWiFi 3G: sistemas/router_xiaomi.md
     - Ubuntu Phone: sistemas/ubuntu_phone.md
-    - uConsole: sistemas/uconsole.md
     - Windows: sistemas/trucos_windows.md
   - Varios:
     - Bicicleta: varios/bici.md
