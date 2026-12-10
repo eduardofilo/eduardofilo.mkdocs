@@ -1,4 +1,4 @@
-Babel==2.14.0
+Babel==2.19.0
 backrefs==8.0
 CacheControl==0.14.3
 certifi==2026.10.19
