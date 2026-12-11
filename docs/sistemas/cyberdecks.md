@@ -35,7 +35,8 @@ permalink: /sistemas/cyberdecks.html
 
 ### Enlaces
 
-* [CardputerZero Guide](https://docs.m5stack.com/en/compute/cardputerzero/usage)
+- [CardputerZero Guide](https://docs.m5stack.com/en/compute/cardputerzero/usage)
+- [CardputerZero Application Development Guidelines](https://cardputer.cc/#/documents/cp0-dev)
 
 ### Aplicaciones interesantes
 
