@@ -143,7 +143,9 @@ Si un juego no arranca por falta de alguna dependencia, podemos instalarla y lue
 
 8. Cerrar la ventana de Propiedades y pulsar `Jugar`.
 
-En caso de que un juego requiriera varias dependencias, podemos incorporar tantas entradas `STEAM_COMPAT_DATA_PATH` como sean necesarias separadas por un espacio.
+En caso de que un juego requiriera varias dependencias, hay que instalarlas todas en la misma carpeta, porque si se repite `STEAM_COMPAT_DATA_PATH` solo cuenta la última. Para ello, antes de abrir el lanzador de cada instalador adicional, ponemos en sus `Parámetros de lanzamiento` la misma línea del paso 7.
+
+Con este cambio el juego deja de usar su carpeta original de `compatdata`. Si guardaba ahí las partidas, parecerá que han desaparecido, pero siguen en la carpeta original. Aquí se explica [en qué ruta guarda Proton las partidas de cada juego](https://steamvaults.org/es/blog/steam-linux-native-vs-proton-build#saves).
 
 [Tutorial en vídeo de @Hooandee](https://www.youtube.com/watch?v=WBjUcVzknQg)
 

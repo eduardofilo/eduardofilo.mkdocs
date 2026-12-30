@@ -132,7 +132,7 @@ If a game does not start because of a missing dependency, we can install it and 
 1. Search for the dependency. In the case of the `Micrsoft Windows C++ Runtime` we can download it from [this page](https://learn.microsoft.com/es-es/cpp/windows/latest-supported-vc-redist).
 2. We create a launcher in Steam for the installer of the dependency using steps 1 to 8 of [previous section](#install-any-windows-application) (do not forget to select ProtonGE as compatibility tool).
 3. We open the launcher to install the dependency.
-4. We find out the folder with the identifier corresponding to the installation that we have just made inside the directory `/home/deck/.steam/steam/steamapps/compatdata` (for example helping us with the dates of creation of the folders). We imagine for the example that the path where the dependency has ended up installed is `/home/deck/.steam/steam/steam/steamapps/compatdata/12345678/`.
+4. We find out the folder with the identifier corresponding to the installation that we have just made inside the directory `/home/deck/.steam/steam/steamapps/compatdata` (for example helping us with the dates of creation of the folders). We imagine for the example that the path where the dependency has ended up installed is `/home/deck/.steam/steam/steamapps/compatdata/12345678/`.
 5. Delete the launcher created in step 2.
 6. Select the game in the Steam library that requires the dependency, click the gear icon (`Manage`) and select `Properties...` from the drop-down.
 7. In the `Direct Access` section, in the `Launch Parameters` field, enter the following (changing the path to the appropriate path):
@@ -143,7 +143,9 @@ If a game does not start because of a missing dependency, we can install it and 
 
 8. Close the Properties window and click `Play`.
 
-In case a game requires several dependencies, we can incorporate as many `STEAM_COMPAT_DATA_PATH` entries as needed separated by a space.
+In case a game requires several dependencies, install them all in the same folder, because if `STEAM_COMPAT_DATA_PATH` is repeated only the last one counts. To do so, before opening the launcher of each additional installer, enter the same line from step 7 in its `Launch Parameters`.
+
+With this change the game stops using its original `compatdata` folder. If it kept its saves there, they will seem to have disappeared, but they are still in the original folder. This guide shows [where Proton keeps each game's saves](https://steamvaults.org/blog/steam-linux-native-vs-proton-build#saves).
 
 ## EmuDeck
 
