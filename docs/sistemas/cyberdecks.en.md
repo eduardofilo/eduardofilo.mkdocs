@@ -43,6 +43,10 @@ permalink: /sistemas/cyberdecks.html
 - [Ground0](https://github.com/Irak4t0n/Ground0). An alternative home screen for the CardputerZero that lets you search for apps, browse them by category, and update them individually.
 - [RaspyJack](https://github.com/7h30th3r0n3/Raspyjack). A portable toolkit for auditing network security from a Raspberry Pi or a CardputerZero.
 
+### Distributions
+
+- [Gh0st OS](https://github.com/therezor/CardPuterZeroOS): An alternative operating system for the CardputerZero, with a redesigned interface and support for its applications.
+
 ## Raspad
 
 ### Links
