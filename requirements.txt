@@ -39,4 +39,4 @@ six==1.16.0
 smmap==5.0.1
 urllib3==2.8.0
 watchdog==4.0.0
-zipp==3.19.1
+zipp==4.1.2
