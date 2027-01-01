@@ -40,8 +40,9 @@ permalink: /sistemas/cyberdecks.html
 
 ### Applications
 
-- [Ground0](https://github.com/Irak4t0n/Ground0). An alternative home screen for the CardputerZero that lets you search for apps, browse them by category, and update them individually.
-- [RaspyJack](https://github.com/7h30th3r0n3/Raspyjack). A portable toolkit for auditing network security from a Raspberry Pi or a CardputerZero.
+- [Store catalog](https://cardputer.cc/): Online catalog of applications for the CardputerZero.
+- [Ground0](https://github.com/Irak4t0n/Ground0): An alternative home screen for the CardputerZero that lets you search for apps, browse them by category, and update them individually.
+- [RaspyJack](https://github.com/7h30th3r0n3/Raspyjack): A portable toolkit for auditing network security from a Raspberry Pi or a CardputerZero.
 - [Ultimate Remote for Cardputer ADV / ZERO](https://github.com/geo-tp/Ultimate-Remote): A universal infrared remote with an extensive database of remote profiles and support for Flipper-IRDB files.
 
 ### Distributions
