@@ -42,6 +42,7 @@ permalink: /sistemas/cyberdecks.html
 
 - [Ground0](https://github.com/Irak4t0n/Ground0). Pantalla de inicio alternativa para el CardputerZero que permite buscar aplicaciones, explorarlas por categorías y actualizarlas individualmente.
 - [RaspyJack](https://github.com/7h30th3r0n3/Raspyjack). Conjunto de herramientas portátil para auditar la seguridad de redes desde una Raspberry Pi o un CardputerZero.
+- [Ultimate Remote for Cardputer ADV / ZERO](https://github.com/geo-tp/Ultimate-Remote): Mando a distancia universal por infrarrojos con una amplia base de perfiles y compatibilidad con archivos de Flipper-IRDB.
 
 ### Distribuciones
 
